@@ -150,8 +150,7 @@
     <td>
         1. Adiciona o curso a dashboard de cursos inscritos.<br>
         2. Relaciona a avaliação do usuário ao curso.<br>
-        3. Abre a página de comentários.<br>
-        4. Abre a página da primeira aula.
+        3. Abre a página de comentários.
     </td>
   </tr>
   <tr>
