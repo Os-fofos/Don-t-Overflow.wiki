@@ -30,11 +30,11 @@
   </tr>
   <tr>
     <th>Pré-condições</th>
-    <td>O aluno deve estar logado no sistema.<br>O aluno deve ter realizado a inscrição no curso em questão.</td>
+    <td>1. O aluno deve estar logado no sistema.<br>2. O aluno deve ter realizado a inscrição no curso em questão.</td>
   </tr>
   <tr>
     <th>Pós-condição</th>
-    <td>O aluno vai prosseguir com seu aprendizado na plataforma.<br>Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
+    <td>1. O aluno vai prosseguir com seu aprendizado na plataforma.<br>2. Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
   </tr>
   <tr>
     <th>Pontos de Inclusão</th>
