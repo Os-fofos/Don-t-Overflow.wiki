@@ -112,3 +112,118 @@
     <td>Os alunos só podem ter acesso ao certificado assim que concluírem o curso.</td>
   </tr>
 </table>
+
+<h2>Especificação do Cenário – Inscrever-se num curso</h2>
+<h3>Caso de Uso – Inscrever-se num curso - feito por Felipe do Nascimento Fonseca</h3>
+
+<table border="1">
+  <tr>
+    <th>Identificador</th>
+    <td>UC001</td>
+  </tr>
+  <tr>
+    <th>Nome</th>
+    <td>Inscrever-se num curso</td>
+  </tr>
+  <tr>
+    <th>Atores</th>
+    <td>Aluno</td>
+  </tr>
+  <tr>
+    <th>Sumário</th>
+    <td>O sistema deve permitir que os alunos se inscrevam em um curso para consumir posteriormente.</td>
+  </tr>
+  <tr>
+    <th>Complexidade</th>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <th>Regras de Negócio</th>
+    <td>RN1, RN2</td>
+  </tr>
+  <tr>
+    <th>Pré-condições</th>
+    <td>1. Para se inscrever ou avaliar o curso, o aluno deve estar logado e dentro da página do curso.</td>
+  </tr>
+  <tr>
+    <th>Pós-condição</th>
+    <td>
+        1. Adiciona o curso a dashboard de cursos inscritos.<br>
+        2. Relaciona a avaliação do usuário ao curso.<br>
+        3. Abre a página de comentários.<br>
+        4. Abre a página da primeira aula.
+    </td>
+  </tr>
+  <tr>
+    <th>Pontos de Inclusão</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>Pontos de Extensão</th>
+    <td>-</td>
+  </tr>
+</table>
+
+<h4>Fluxo Principal</h4>
+<table border="1">
+  <tr>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td>1. O usuário acessa a página de um curso.</td>
+    <td>2. O sistema exibirá a página do curso selecionado.</td>
+  </tr>
+  <tr>
+    <td>3. O usuário selecionará a opção de inscrever-se no curso</td>
+    <td>4. O sistema cadastra o curso no perfil do usuário e então o leva para a página da primeira aula do curso em questão.</td>
+  </tr>
+</table>
+
+<h4>Fluxos alternativos</h4>
+<table border="1">
+  <tr>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td>1. No passo 1 o usuário pode optar por assistir um pequeno vídeo de apresentação do curso.</td>
+    <td>2. Iniciar o vídeo para a exibição ao usuário.</td>
+  </tr>
+  <tr>
+    <td>3. No passo 1 o usuário pode optar por avaliar positivamente ou negativamente o curso.</td>
+    <td>4. O sistema deverá adicionar a avaliação do usuário à reputação do curso.</td>
+  </tr>
+  <tr>
+    <td>5. No passo 1 o usuário pode optar por abrir a página de comentários do curso.</td>
+    <td>6. O sistema deverá direcionar o usuário para a página dos comentários do curso em questão.</td>
+  </tr>
+</table>
+
+<h4>Fluxos de exceção</h4>
+<table border="1">
+  <tr>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td>1. tentou avaliar ou se inscrever no curso sem realizar login.</td>
+    <td>2. O sistema retornará uma mensagem de erro ao usuário avisando da necessidade do login.</td>
+  </tr>
+</table>
+
+<h4>Regras de Negócio do Caso de Uso</h4>
+<table border="1">
+  <tr>
+    <th>Número</th>
+    <th>Regra de Negócio</th>
+  </tr>
+  <tr>
+    <td>RN1</td>
+    <td>O aluno deve estar logado para se inscrever no curso</td>
+  </tr>
+  <tr>
+    <td>RN2</td>
+    <td>O curso já deve estar completo e disponível para que um aluno possa se inscrever.</td>
+  </tr>
+</table>
