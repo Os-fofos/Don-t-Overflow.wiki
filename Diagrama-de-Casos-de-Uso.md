@@ -119,7 +119,7 @@
 <table border="1">
   <tr>
     <th>Identificador</th>
-    <td>UC001</td>
+    <td>UC002</td>
   </tr>
   <tr>
     <th>Nome</th>
@@ -139,7 +139,7 @@
   </tr>
   <tr>
     <th>Regras de Negócio</th>
-    <td>RN1, RN2</td>
+    <td>RN4, RN5</td>
   </tr>
   <tr>
     <th>Pré-condições</th>
@@ -219,11 +219,12 @@
     <th>Regra de Negócio</th>
   </tr>
   <tr>
-    <td>RN1</td>
+    <td>RN4</td>
     <td>O aluno deve estar logado para se inscrever no curso</td>
   </tr>
   <tr>
-    <td>RN2</td>
+    <td>RN5</td>
     <td>O curso já deve estar completo e disponível para que um aluno possa se inscrever.</td>
   </tr>
 </table>
+
