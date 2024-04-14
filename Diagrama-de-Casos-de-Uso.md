@@ -227,3 +227,121 @@
   </tr>
 </table>
 
+<h2>Especificação do Cenário – Buscar curso</h2>
+<h3>Caso de Uso – Buscar curso</h3>
+
+<table border="1">
+  <tr>
+    <th>Identificador</th>
+    <td>UC002</td>
+  </tr>
+  <tr>
+    <th>Nome</th>
+    <td>Buscar curso.</td>
+  </tr>
+  <tr>
+    <th>Atores</th>
+    <td>Aluno.</td>
+  </tr>
+  <tr>
+    <th>Sumário</th>
+    <td>O sistema deve permitir que os alunos busquem um curso para consumir ou que já consomem.</td>
+  </tr>
+  <tr>
+    <th>Complexidade</th>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <th>Regras de Negócio</th>
+    <td>Não pode ser feita busca vazia nem com caracteres inválidos.</td>
+  </tr>
+  <tr>
+    <th>Pré-condições</th>
+    <td>
+      1. Para poder fazer o cancelamento direto pela tela de busca o aluno tem que estar logado.<br>
+      2. Para conseguir consumir o curso o aluno têm que estar logado.
+    </td>
+  </tr>
+  <tr>
+    <th>Pós-condição</th>
+    <td>
+      1. Apresenta o curso que foi buscado.<br>
+      2. Mostra ao usuário do site as características e conteúdo do curso procurado.<br>
+      3. Apresenta diversos resultados semelhantes
+    </td>
+  </tr>
+  <tr>
+    <th>Pontos de Inclusão</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>Pontos de Extensão</th>
+    <td>-</td>
+  </tr>
+</table>
+
+<h2>Fluxo Principal</h2>
+
+<table border="1">
+  <tr>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td>1. O usuário busca por um curso de interesse.</td>
+    <td>2. Sistema apresenta ao usuário o curso buscado ou retorna nada(caso não possua o conteúdo da busca)</td>
+  </tr>
+  <tr>
+    <td>3. Aluno pode decidir consumir o curso buscado ou não</td>
+    <td>4. O sistema realiza o caso de uso “Consumir curso”</td>
+  </tr>
+  <tr>
+    <td>6. Aluno pode cancelar a inscrição no curso buscado</td>
+    <td>5. O sistema leva o aluno para a página do curso</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>7. O sistema realiza o caso de uso “Cancelar inscrição do curso”</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>8. O sistema apresenta uma tela de confirmação de cancelamento</td>
+  </tr>
+</table>
+
+<h2>Fluxos alternativos:</h2>
+
+<table border="1">
+  <tr>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td>9. No Passo 3 e 5 o ator pode fazer a inscrição ou o cancelamento direto na tela de busca.</td>
+    <td>10. O sistema oferece as duas opções ao passar o mouse sobre o curso buscado.</td>
+  </tr>
+</table>
+
+<h2>Regras de Negócio Casos de Uso</h2>
+
+<table border="1">
+  <tr>
+    <th>Número</th>
+    <th>Regra de Negócio</th>
+  </tr>
+  <tr>
+    <td>RN1</td>
+    <td>Qualquer usuário do site pode fazer a busca de cursos.</td>
+  </tr>
+  <tr>
+    <td>RN2</td>
+    <td>O curso não precisa estar completo para fazer a busca.</td>
+  </tr>
+  <tr>
+    <td>RN3</td>
+    <td>O curso deve estar publicado.</td>
+  </tr>
+</table>
+
+
+
