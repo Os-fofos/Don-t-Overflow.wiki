@@ -228,7 +228,7 @@
 </table>
 
 <h2>Especificação do Cenário – Buscar curso</h2>
-<h3>Caso de Uso – Buscar curso</h3>
+<h3>Caso de Uso – Buscar curso - Feito por Wellington Fernandes Muniz de Jesus</h3>
 
 <table border="1">
   <tr>
