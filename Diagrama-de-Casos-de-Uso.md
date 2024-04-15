@@ -34,7 +34,6 @@
   </tr>
   <tr>
     <th>Pós-condição</th>
-Atividades realizadas registradas e atualizads o percentual de conclusão
     <td>1. A conclusão das aulas/questões são registradas.<br>2. O percentual de pregresso do curso é atualizado.<br>3. Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
   </tr>
   <tr>
