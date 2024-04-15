@@ -1,4 +1,4 @@
-![Don't Overflow](https://github.com/Os-fofos/Don-t-Overflow/assets/125095278/7a3cc166-0ddb-4cad-ba66-f88e4a951237)
+![Don't Overflow](https://github.com/Os-fofos/Don-t-Overflow/assets/125095278/1a5cf6b8-c20a-4801-8db5-7deffaed2086)
 
 <h2>Especificação do Cenário – Consumir curso</h2>
 <h3>Caso de Uso – Consumir curso - feito por Gustavo Garabetti</h3>
