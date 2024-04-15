@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <th>Regras de Negócio</th>
-    <td>RN1, RN2, RN3</td>
+    <td>RN1, RN2</td>
   </tr>
   <tr>
     <th>Pré-condições</th>
@@ -34,7 +34,8 @@
   </tr>
   <tr>
     <th>Pós-condição</th>
-    <td>1. O aluno vai prosseguir com seu aprendizado na plataforma.<br>2. Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
+Atividades realizadas registradas e atualizads o percentual de conclusão
+    <td>1. A conclusão das aulas/questões são registradas.<br>2. O percentual de pregresso do curso é atualizado.<br>3. Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
   </tr>
   <tr>
     <th>Pontos de Inclusão</th>
@@ -101,15 +102,11 @@
   </tr>
   <tr>
     <td>RN1</td>
-    <td>Somente alunos inscritos num curso podem consumi-lo.</td>
-  </tr>
-  <tr>
-    <td>RN2</td>
     <td>O curso já deve estar completo e disponível para que um aluno possa se inscrever.</td>
   </tr>
   <tr>
-    <td>RN3</td>
-    <td>Os alunos só podem ter acesso ao certificado assim que concluírem o curso.</td>
+    <td>RN2</td>
+    <td>Os alunos só podem ter acesso ao certificado quando concluírem o curso.</td>
   </tr>
 </table>
 
