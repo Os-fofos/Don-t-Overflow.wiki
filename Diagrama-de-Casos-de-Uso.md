@@ -73,12 +73,12 @@
     <td>5. O Sistema exibe a página do curso, incluindo porcentagem de conclusão e cronograma dos conteúdos.</td>
   </tr>
   <tr>
-    <td>6. O aluno seleciona uma aula específica ou retoma a partir de onde ele parou no curso.</td>
+    <td>6. O aluno seleciona um conteúdo específico ou retoma a partir de onde ele parou no curso.</td>
     <td></td>
   </tr>
   <tr>
     <td></td>
-    <td>7. O Sistema busca o conteúdo em questão e o exibe.</td>
+    <td>7. O Sistema busca o conteúdo em questão e o exibe na tela.</td>
   </tr>
   <tr>
     <td>8. O aluno assiste a aula, lê o artigo ou resolve o questionário.</td>
@@ -86,7 +86,11 @@
   </tr>
   <tr>
     <td></td>
-    <td>9. O Sistema marca o conteúdo como feito no cronograma, recalcula o progresso do aluno no curso, atualiza o histórico do aluno em questionários e direciona automaticamente o aluno para o próximo conteúdo.</td>
+    <td>9. O Sistema marca o conteúdo como feito no cronograma e atualiza o progresso do aluno no curso.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>9. O Sistema direciona automaticamente o aluno para o próximo conteúdo, se houver.</td>
   </tr>
   <tr>
     <td></td>
