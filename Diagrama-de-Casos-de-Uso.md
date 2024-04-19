@@ -2,6 +2,7 @@
 
 <h2>Especificação do Cenário – Consumir curso</h2>
 <h3>Caso de Uso – Consumir curso - feito por Gustavo Garabetti</h3>
+<h4>Link do protótipo no figma: https://www.figma.com/proto/cXUawjmL91U9HpF0kiaKIV/Projeto-de-Software---Don't-Overflow?node-id=1-2&mode=design&t=atUiqboi7qM3QiWr-1</h4>
 
 <table border="1">
   <tr>
