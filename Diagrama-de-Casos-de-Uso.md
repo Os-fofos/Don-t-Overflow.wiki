@@ -1,8 +1,8 @@
 ![Don't Overflow](https://github.com/Os-fofos/Don-t-Overflow/assets/125095278/1a5cf6b8-c20a-4801-8db5-7deffaed2086)
 
 <h2>Especificação do Cenário – Consumir curso</h2>
+<h4>Link do protótipo do figma: <a href="https://www.figma.com/proto/cXUawjmL91U9HpF0kiaKIV/Projeto-de-Software---Don't-Overflow?node-id=1-2&mode=design&t=atUiqboi7qM3QiWr-1" target="_blank">Clique aqui!<br></br></a></h4>
 <h3>Caso de Uso – Consumir curso - feito por Gustavo Garabetti</h3>
-<a href="https://www.figma.com/proto/cXUawjmL91U9HpF0kiaKIV/Projeto-de-Software---Don't-Overflow?node-id=1-2&mode=design&t=atUiqboi7qM3QiWr-1" target="_blank">Link do protótipo no figma deste caso de uso</a>
 
 <table border="1">
   <tr>
