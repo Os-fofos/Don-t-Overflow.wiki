@@ -89,8 +89,8 @@
     <td>9. O Sistema marca o conteúdo como feito no cronograma, recalcula o progresso do aluno no curso, atualiza o histórico do aluno em questionários e direciona automaticamente o aluno para o próximo conteúdo.</td>
   </tr>
   <tr>
-    <td>10. Caso de Uso é encerrado.</td>
     <td></td>
+    <td>10. Caso de Uso é encerrado.</td>
   </tr>
 </table>
 
