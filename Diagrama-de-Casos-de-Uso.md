@@ -53,19 +53,43 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>1. O aluno acessa um curso onde ele já está inscrito.</td>
-    <td>2. O Sistema exibe a página do curso, incluindo o cronograma dos conteúdos.</td>
+    <td>1. O aluno acessa a página de cursos onde já se inscreveu.</td>
+    <td></td>
   </tr>
   <tr>
-    <td>3. O aluno seleciona uma aula específica ou retoma a partir de onde ele parou no curso.</td>
-    <td>4. O Sistema carrega o conteúdo em questão e o exibe.</td>
+    <td></td>
+    <td>2. O Sistema exibe a relação de cursos do aluno.</td>
   </tr>
   <tr>
-    <td>5. O aluno assiste a aula, lê o artigo ou resolve o questionário.</td>
-    <td>6. O Sistema marca o conteúdo como feito no cronograma e direciona automaticamente o aluno para o próximo conteúdo.</td>
+    <td>3. O aluno acessa um curso onde ele já está inscrito.</td>
+    <td></td>
   </tr>
   <tr>
-    <td>7. Caso de Uso é encerrado.</td>
+    <td></td>
+    <td>4. O Sistema busca progresso do aluno no curso.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>5. O Sistema exibe a página do curso, incluindo porcentagem de conclusão e cronograma dos conteúdos.</td>
+  </tr>
+  <tr>
+    <td>6. O aluno seleciona uma aula específica ou retoma a partir de onde ele parou no curso.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>7. O Sistema busca o conteúdo em questão e o exibe.</td>
+  </tr>
+  <tr>
+    <td>8. O aluno assiste a aula, lê o artigo ou resolve o questionário.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>9. O Sistema marca o conteúdo como feito no cronograma, recalcula o progresso do aluno no curso, atualiza o histórico do aluno em questionários e direciona automaticamente o aluno para o próximo conteúdo.</td>
+  </tr>
+  <tr>
+    <td>10. Caso de Uso é encerrado.</td>
     <td></td>
   </tr>
 </table>
