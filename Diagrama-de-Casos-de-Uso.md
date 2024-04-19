@@ -105,8 +105,20 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>5. Ao completar o último conteúdo do curso, o usuário é direcionado a uma página de conclusão.</td>
-    <td>6. O sistema fornece a opção de gerar o certificado de conclusão do curso, a opção de avaliar curso e recomendar cursos relacionados.</td>
+    <td>5.1.1 O aluno conclui o último conteúdo do curso. </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>5.1.2 O sistema busca o conteúdo e exibe uma página de conclusão de curso.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>5.1.3 O sistema fornece a opção de avaliar curso e recomenda cursos relacionados.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>5.1.4 O caso de uso é encerrado.</td>
   </tr>
 </table>
 
@@ -117,8 +129,12 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>5. O aluno tentou concluir um conteúdo mas houve falha na conexão de internet.</td>
-    <td>6. O sistema retorna a partir da última tarefa realizada pelo aluno.</td>
+    <td>5.2.1 O aluno tentou concluir um conteúdo mas houve falha na conexão de internet.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>5.2.2 O sistema retorna a partir da última tarefa realizada pelo aluno.</td>
   </tr>
 </table>
 
