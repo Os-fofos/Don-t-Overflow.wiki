@@ -90,11 +90,11 @@
   </tr>
   <tr>
     <td></td>
-    <td>9. O Sistema direciona automaticamente o aluno para o próximo conteúdo, se houver.</td>
+    <td>10. O Sistema direciona automaticamente o aluno para o próximo conteúdo, se houver.</td>
   </tr>
   <tr>
     <td></td>
-    <td>10. Caso de Uso é encerrado.</td>
+    <td>11. Caso de Uso é encerrado.</td>
   </tr>
 </table>
 
