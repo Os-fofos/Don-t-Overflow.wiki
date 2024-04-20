@@ -155,6 +155,7 @@
 </table>
 
 <h2>Especificação do Cenário – Inscrever-se num curso</h2>
+<h4>Link do protótipo do figma: <a href="https://www.figma.com/file/vERtMUASZltFx8sPg5DXtR/Untitled?type=design&node-id=0%3A1&mode=design&t=rpby4s2Mze2Pwt6G-1" target="_blank">Clique aqui!<br></br></a></h4>
 <h3>Caso de Uso – Inscrever-se num curso - feito por Felipe do Nascimento Fonseca</h3>
 
 <table border="1">
@@ -184,14 +185,17 @@
   </tr>
   <tr>
     <th>Pré-condições</th>
-    <td>1. Para se inscrever ou avaliar o curso, o aluno deve estar logado e dentro da página do curso.</td>
+    <td>
+      1. Para se inscrever no curso o aluno deve estar logado<br>
+      2. O aluno deve estar dentro da página do curso.<br>
+      3. O aluno não pode estar inscrito no curso selecionado
+    </td>
   </tr>
   <tr>
     <th>Pós-condição</th>
     <td>
-        1. Adiciona o curso a dashboard de cursos inscritos.<br>
-        2. Relaciona a avaliação do usuário ao curso.<br>
-        3. Abre a página de comentários.
+        1. Curso adicionado a lista de cursos inscritos do Aluno.<br>
+        2. Adiciona uma unidade a contagem de inscritos ao curso.
     </td>
   </tr>
   <tr>
@@ -211,12 +215,16 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>1. O usuário acessa a página de um curso.</td>
-    <td>2. O sistema exibirá a página do curso selecionado.</td>
+    <td>1. O usuário acessa a página de busca.</td>
+    <td>2. O sistema exibirá uma página de cursos disponíveis.</td>
   </tr>
   <tr>
-    <td>3. O usuário selecionará a opção de inscrever-se no curso</td>
-    <td>4. O sistema cadastra o curso no perfil do usuário e então o leva para a página da primeira aula do curso em questão.</td>
+    <td>3. O usuário clica no icone de um curso.</td>
+    <td>4. O sistema exibirá a página detalhada do curso selecionado.</td>
+  </tr>
+  <tr>
+    <td>5. O usuário clica no botão de inscrever-se do curso.</td>
+    <td>6. O sistema adicionará a lista de cursos inscritos do usuário o curso selecionado e exibirá uma página confirmando a inscrição.</td>
   </tr>
 </table>
 
@@ -227,16 +235,12 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>1. No passo 1 o usuário pode optar por assistir um pequeno vídeo de apresentação do curso.</td>
-    <td>2. Iniciar o vídeo para a exibição ao usuário.</td>
+    <td>5.1. Usuário tenta se inscrever num curso já inscrito.</td>
+    <td>5.2. Sistema retorna uma mensagem dizendo que o curso já foi inscrito anteriormente.</td>
   </tr>
   <tr>
-    <td>3. No passo 1 o usuário pode optar por avaliar positivamente ou negativamente o curso.</td>
-    <td>4. O sistema deverá adicionar a avaliação do usuário à reputação do curso.</td>
-  </tr>
-  <tr>
-    <td>5. No passo 1 o usuário pode optar por abrir a página de comentários do curso.</td>
-    <td>6. O sistema deverá direcionar o usuário para a página dos comentários do curso em questão.</td>
+    <td>4.1. Usuário clica no botão de avaliações do curso.</td>
+    <td>4.2. Sistema exibe uma página com as avaliações do curso.</td>
   </tr>
 </table>
 
@@ -247,8 +251,12 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>1. tentou avaliar ou se inscrever no curso sem realizar login.</td>
-    <td>2. O sistema retornará uma mensagem de erro ao usuário avisando da necessidade do login.</td>
+    <td>5.1. tentou se inscrever no curso sem realizar login.</td>
+    <td>5.2. O sistema retornará uma mensagem de erro ao usuário avisando da necessidade do login.</td>
+  </tr>
+  <tr>
+    <td>5.3. O usuário tentou se inscrever no curso porém ele não está mais disponível</td>
+    <td>5.4. O sistema retornará uma mensagem de erro ao usuário avisando que o curso está indisponível e o envia para a página inicial.</td>
   </tr>
 </table>
 
@@ -260,13 +268,14 @@
   </tr>
   <tr>
     <td>RN4</td>
-    <td>O aluno deve estar logado para se inscrever no curso</td>
+    <td>O aluno não pode estar inscrito no curso para se inscrever no mesmo</td>
   </tr>
   <tr>
     <td>RN5</td>
     <td>O curso já deve estar completo e disponível para que um aluno possa se inscrever.</td>
   </tr>
 </table>
+
 
 <h2>Especificação do Cenário – Buscar curso</h2>
 <h3>Caso de Uso – Buscar curso - Feito por Wellington Fernandes Muniz de Jesus</h3>
