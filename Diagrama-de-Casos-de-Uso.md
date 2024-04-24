@@ -280,6 +280,8 @@
 <h2>Especificação do Cenário – Cancelar Inscrição no curso</h2>
 <h3>Caso de Uso – Cancelar curso</h3>
 
+<h4>Link do protótipo do figma: <a href="https://www.figma.com/file/cQEBVB4ekDc48AasTSia1S/Projeto-de-Software---Don't-Overflow---Busca-Curso?type=design&node-id=0%3A1&mode=design&t=bVEdYFUSbND126CC-1" target="_blank">Clique aqui!</a></h4>
+
 <table border="1">
   <tr>
     <th>Identificador</th>
@@ -376,8 +378,6 @@
     <td>O curso deve estar publicado.</td>
   </tr>
 </table>
-
-<h4>Link do protótipo do figma: <a href="https://www.figma.com/file/cQEBVB4ekDc48AasTSia1S/Projeto-de-Software---Don't-Overflow---Busca-Curso?type=design&node-id=0%3A1&mode=design&t=bVEdYFUSbND126CC-1" target="_blank">Clique aqui!</a></h4>
 
 
 
