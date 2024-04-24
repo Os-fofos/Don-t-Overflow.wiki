@@ -393,5 +393,107 @@
   </tr>
 </table>
 
+<h2>Especificação do Cenário – Cancelar Inscrição no curso</h2>
+<h3>Caso de Uso – Buscar curso</h3>
+
+<table border="1">
+  <tr>
+    <th>Identificador</th>
+    <td>UC002</td>
+  </tr>
+  <tr>
+    <th>Nome</th>
+    <td>Cancelar inscrição no curso</td>
+  </tr>
+  <tr>
+    <th>Atores</th>
+    <td>Aluno</td>
+  </tr>
+  <tr>
+    <th>Sumário</th>
+    <td>O sistema deve permitir que os alunos façam o cancelamento da inscrição no curso.</td>
+  </tr>
+  <tr>
+    <th>Complexidade</th>
+    <td>Baixa</td>
+  </tr>
+  <tr>
+    <th>Regras de Negócio</th>
+    <td>O sistema não permite o cancelamento em cursos que o aluno não está inscrito.</td>
+  </tr>
+  <tr>
+    <th>Pré-condições</th>
+    <td>Para poder fazer o cancelamento do curso o aluno tem que estar logado.<br>O aluno só consegue fazer o cancelamento dos cursos que está inscrito.</td>
+  </tr>
+  <tr>
+    <th>Pós-condição</th>
+    <td>Cancela o curso desejado pelo aluno<br>Apresenta uma tela de confirmação do cancelamento do curso.</td>
+  </tr>
+  <tr>
+    <th>Pontos de Inclusão</th>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>Pontos de Extensão</th>
+    <td>-</td>
+  </tr>
+</table>
+
+<h4>Fluxo Principal</h4>
+<table border="1">
+  <tr>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td>O usuário busca por um curso para fazer o cancelamento.</td>
+    <td>Sistema apresenta ao usuário o curso buscado ou retorna nada(caso não possua o conteúdo da busca)</td>
+  </tr>
+  <tr>
+    <td>Aluno pode decidir cancelar o curso ou não.</td>
+    <td>O sistema permite o aluno decidir se quer ou não cancelar o curso</td>
+  </tr>
+  <tr>
+    <td>Aluno faz o cancelamento do curso.</td>
+    <td>O sistema realiza o caso de uso “Cancelar inscrição do curso”<br>O sistema apresenta uma tela de confirmação de cancelamento, e retorna a tela com a opção de se inscrever.</td>
+  </tr>
+</table>
+
+<h4>Fluxos alternativos</h4>
+<table border="1">
+  <tr>
+    <th>Fluxo Alternativo – Passo 4 - condição</th>
+    <th>Ações do Ator</th>
+    <th>Ações do Sistema</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Se estiver logado e inscrito, o aluno pode fazer o cancelamento do curso</td>
+    <td>O sistema irá apresentar a confirmação de cancelamento</td>
+  </tr>
+</table>
+
+<h4>Regras de Negócio Casos de Uso</h4>
+<table border="1">
+  <tr>
+    <th>Número</th>
+    <th>Regra de Negócio</th>
+  </tr>
+  <tr>
+    <td>RN1</td>
+    <td>O aluno deve estar logado para fazer o cancelamento do curso.</td>
+  </tr>
+  <tr>
+    <td>RN2</td>
+    <td>O sistema deve apresentar uma tela de confirmação de cancelamento</td>
+  </tr>
+  <tr>
+    <td>RN3</td>
+    <td>O curso deve estar publicado.</td>
+  </tr>
+</table>
+
+<h4>Link do protótipo do figma: <a href="https://www.figma.com/file/cQEBVB4ekDc48AasTSia1S/Projeto-de-Software---Don't-Overflow---Busca-Curso?type=design&node-id=0%3A1&mode=design&t=bVEdYFUSbND126CC-1" target="_blank">Clique aqui!</a></h4>
+
 
 
