@@ -305,7 +305,7 @@
   </tr>
   <tr>
     <th>Regras de Negócio</th>
-    <td>O sistema não permite o cancelamento em cursos que o aluno não está inscrito.</td>
+    <td>RN1, RN2, RN3</td>
   </tr>
   <tr>
     <th>Pré-condições</th>
