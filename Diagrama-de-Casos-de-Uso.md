@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <th>Pós-condição</th>
-    <td>1. A conclusão das aulas/questões são registradas.<br>2. O percentual de pregresso do curso é atualizado.<br>3. Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
+    <td>1. A conclusão das aulas/questões são registradas.<br>2. O percentual de progresso do curso é atualizado.<br>3. Ao fim do curso, ele terá acesso a um certificado de conclusão.</td>
   </tr>
   <tr>
     <th>Pontos de Inclusão</th>
@@ -90,7 +90,11 @@
   </tr>
   <tr>
     <td></td>
-    <td>10. O Sistema direciona automaticamente o aluno para o próximo conteúdo, se houver.</td>
+    <td>10. O Sistema atualiza o progresso do aluno no curso.</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>11. O Sistema direciona automaticamente o aluno para o próximo conteúdo, se houver.</td>
   </tr>
   <tr>
     <td></td>
