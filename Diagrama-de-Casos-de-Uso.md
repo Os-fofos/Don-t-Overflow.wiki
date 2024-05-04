@@ -336,16 +336,16 @@
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td>O usuário busca por um curso para fazer o cancelamento.</td>
-    <td>Sistema apresenta ao usuário o curso buscado ou retorna nada(caso não possua o conteúdo da busca)</td>
+    <td>1. O usuário acessa a tela do curso para fazer o cancelamento.</td>
+    <td>2. Sistema apresenta ao usuário a tela do curso </td>
   </tr>
   <tr>
-    <td>Aluno pode decidir cancelar o curso ou não.</td>
-    <td>O sistema permite o aluno decidir se quer ou não cancelar o curso</td>
+    <td>3. Aluno clica para cancelar o curso.</td>
+    <td>4. O sistema permite o aluno decidir se quer ou não cancelar o curso</td>
   </tr>
   <tr>
-    <td>Aluno faz o cancelamento do curso.</td>
-    <td>O sistema realiza o caso de uso “Cancelar inscrição do curso”<br>O sistema apresenta uma tela de confirmação de cancelamento, e retorna a tela com a opção de se inscrever.</td>
+    <td>5. Aluno faz o cancelamento do curso.</td>
+    <td>6. O sistema realiza o caso de uso “Cancelar inscrição do curso”<br>6.1. O sistema apresenta uma tela de confirmação de cancelamento, e retorna a tela com a opção de se inscrever.</td>
   </tr>
 </table>
 
@@ -358,8 +358,8 @@
   </tr>
   <tr>
     <td></td>
-    <td>Se estiver logado e inscrito, o aluno pode fazer o cancelamento do curso</td>
-    <td>O sistema irá apresentar a confirmação de cancelamento</td>
+    <td>1. Se estiver logado e inscrito, o aluno pode fazer o cancelamento do curso</td>
+    <td>2. O sistema irá apresentar a confirmação de cancelamento</td>
   </tr>
 </table>
 
