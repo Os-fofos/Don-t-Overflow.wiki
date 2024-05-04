@@ -349,15 +349,13 @@
   </tr>
 </table>
 
-<h2>Fluxos alternativos</h2>
+<h4>Fluxos alternativos</h4>
 <table border="1">
   <tr>
-    <th>Fluxo Alternativo – Passo 4 - condição</th>
     <th>Ações do Ator</th>
     <th>Ações do Sistema</th>
   </tr>
   <tr>
-    <td></td>
     <td>1. Se estiver logado e inscrito, o aluno pode fazer o cancelamento do curso</td>
     <td>2. O sistema irá apresentar a confirmação de cancelamento</td>
   </tr>
