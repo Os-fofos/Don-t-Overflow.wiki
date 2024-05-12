@@ -2,7 +2,7 @@
 <h3>Parte 1 : Interação com o objeto fronteira</h3>
 <img src="https://github.com/Os-fofos/Don-t-Overflow/assets/125095278/19d1849f-d066-4e54-87ec-977f146bc868">
 <h3>Parte 2 : Diagrama completo</h3>
-<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/125095278/f6d93969-a815-4211-9e8a-a0e2d0dad5e7">
+<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/125095278/6d68629e-ba13-40f0-b70b-b7d83d7327e5">
 
 <h2>Caso de uso : Cancelar Curso - Feito por Wellington Muniz</h2>
 <h3>Parte 1 : Interação com o objeto fronteira</h3>
