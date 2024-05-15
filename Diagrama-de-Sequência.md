@@ -12,8 +12,9 @@
 
 <h2>Caso de uso : Inscrever-se - Feito por Felipe Fonseca</h2>
 <h3>Parte 1 : Interação com o objeto fronteira</h3>
-<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/89118274/9bab4763-62b7-4b4b-a798-4adbbefe5b53">
+<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/89118274/2d08e66f-239c-4078-968b-1f2b64c09304">
 <h3>Parte 2 : Diagrama completo</h3>
-<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/89118274/9bab4763-62b7-4b4b-a798-4adbbefe5b53">
+<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/89118274/2d08e66f-239c-4078-968b-1f2b64c09304">
+
 
 
