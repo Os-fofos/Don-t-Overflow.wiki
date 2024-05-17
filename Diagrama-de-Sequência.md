@@ -8,7 +8,7 @@
 <h3>Parte 1 : Interação com o objeto fronteira</h3>
 <img src="https://github.com/Os-fofos/Don-t-Overflow/assets/80414381/5dbe93d6-911c-4d99-a84a-836446d66300">
 <h3>Parte 2 : Diagrama completo</h3>
-<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/80414381/5dbe93d6-911c-4d99-a84a-836446d66300">
+<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/80414381/57e1ea82-055c-4bdf-a313-cccdb665a361">
 
 <h2>Caso de uso : Inscrever-se - Feito por Felipe Fonseca</h2>
 <h3>Parte 1 : Interação com o objeto fronteira</h3>
