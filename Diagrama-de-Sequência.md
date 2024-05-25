@@ -14,7 +14,8 @@
 <h3>Parte 1 : Interação com o objeto fronteira</h3>
 <img src="https://github.com/Os-fofos/Don-t-Overflow/assets/89118274/51ade485-b63c-48d4-870b-be5cae167584">
 <h3>Parte 2 : Diagrama completo</h3>
-<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/89118274/d11bf1af-c9d9-4e7e-a6a8-da790e96ad72">
+<img src="https://github.com/Os-fofos/Don-t-Overflow/assets/80414381/d3bcf7c3-8134-4d9d-bf58-7617ba1d8a2a">
+
 
 
 
